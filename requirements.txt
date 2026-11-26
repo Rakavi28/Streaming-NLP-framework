@@ -1,0 +1,16 @@
+torch>=2.1.0
+transformers>=4.38.0
+datasets>=2.16.0
+evaluate>=0.4.1
+rouge-score>=0.1.2
+accelerate>=0.26.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+praw>=7.7.1
+pandas>=2.1.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+python-dotenv>=1.0.0
+ipykernel>=6.29.0
